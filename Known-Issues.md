@@ -1,0 +1,2 @@
+# Reload command
+Reload command will reload/update the main plugin configs and the most values from enchantment configs. However, some of them will have effect only after the server restart. The same is for enchantment disabling/enabling, because enchantments are registered on server startup.
