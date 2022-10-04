@@ -1,3 +1,5 @@
+Conflicted enchantments can be changed/removed in each enchantment config file.
+
 # Armor Enchantments
 Name | Description | Applies To | Conflicts With
 -- | -- | -- | --
