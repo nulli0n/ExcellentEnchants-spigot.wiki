@@ -6,9 +6,9 @@ Name | Description | Applies To | Conflicts With
 Aquaman | Grants Water Breathing effect. | Helmet | -
 Bunny Hop | Grants Jump Boost effect. | Boots | -
 Cold Steel | Applies Mining Fatigue effect to the attacker. | Chestplate | -
-Elemental Protection | Reduces Poison, Magic, Wither, Lightning, Freeze damage | All Armor | -
+Elemental Protection | Reduces Poison, Magic, Wither, Lightning, Freeze damage. | All Armor | -
 Flame Walker | Similar to the vanilla Frost Walker enchantment,  creates magma blocks when walking over lava, and causes the wearer to be  immune to damage from magma blocks when stepped on. | Boots | Frost Walker
-Fire Shield | Like Thorns, but ignites the attacker | Chestplate | All Armor | -
+Fire Shield | Like Thorns, but ignites the attacker. | Chestplate | All Armor | -
 Hardened | Grants Damage Resistance effect on receiving damage. | Chestplate | -
 Night Vision | Grants Night Vision effect. | Helmet | -
 Regrowth | Restores certain amount hearts over the time regardless of the food and saturation levels. | Chestplate | -
