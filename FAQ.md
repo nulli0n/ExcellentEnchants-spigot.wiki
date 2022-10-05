@@ -9,5 +9,5 @@ In the `config.yml` there is a `Enchantments.Disabled` section, where you can pr
       - enchant_name
       - other_enchant
 ```
-Enchantment name is the same as enchantment config file name in the `/enchants/` folder.
+Enchantment name is the same as enchantment config file name in the `/enchants/` folder.  
 **Note:** You have to restart the server to apply changes.
