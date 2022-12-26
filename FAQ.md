@@ -11,3 +11,8 @@ In the `config.yml` there is a `Enchantments.Disabled` section, where you can pr
 ```
 Enchantment name is the same as enchantment config file name in the `/enchants/` folder.  
 **Note:** You have to restart the server to apply changes.
+
+## I have duplicated enchant lore!
+If you updated from the version before **ProtocolLib** is required, it's a known issue. You can simply clear item lore and it will be fixed.
+
+If you're in **Creative** gamemode, there is a possibility to have lore duplicated, because in that gamemode you can do any clientside changes on your items, and the server will accept them (enchantment lore is done clientside via packets).
