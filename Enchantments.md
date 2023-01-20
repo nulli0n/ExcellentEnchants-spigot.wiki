@@ -35,8 +35,6 @@ Withered Arrows | Chance to launch an arrow with Wither effect on hit. | Bows, C
 Name | Description | Applies To | Conflicts With
 -- | -- | -- | --
 Blast Mining | Chance to create an explosion that mines all blocks in it's area. | Pickaxes | Tunnel, Veinminer
-Curse of Breaking | Chance to take extra item durability points. | All Items | Unbreaking
-Curse of Misfortune | Chance to have no drop/loot from mobs/blocks. | Tools, Weapons | Fortune, Looting
 Divine Touch | Chance to mine a Spawner with it's Entity Type. | Pickaxes | Smelter
 Haste | Chance to receive Haste effect on block break. | Tools | -
 Lucky Miner | Chance to receive more exp from mined blocks. | Pickaxes | -
@@ -79,4 +77,6 @@ Wither | Chance to apply Wither effect on hit. | Swords, Axes | -
 # Universal Enchantments
 Name | Description | Applies To | Conflicts With
 -- | -- | -- | --
+Curse of Breaking | Chance to take extra item durability points. | All Items | Unbreaking
+Curse of Misfortune | Chance to have no drop/loot from mobs/blocks. | Tools, Weapons | Fortune, Looting
 Curse of Fragility | Prevents item from being grindstoned or anviled. | All Items | -
