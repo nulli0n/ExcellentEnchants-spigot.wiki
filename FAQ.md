@@ -16,3 +16,6 @@ Enchantment name is the same as enchantment config file name in the `/enchants/`
 If you updated from the version before **ProtocolLib** is required, it's a known issue. You can simply clear item lore and it will be fixed.
 
 If you're in **Creative** gamemode, there is a possibility to have lore duplicated, because in that gamemode you can do any clientside changes on your items, and the server will accept them (enchantment lore is done clientside via packets).
+
+## I don't see enchantment descriptions!
+If you're in **Creative** gamemode, it won't be shown until you switch back to **Survival** or **Adventures**. This is not a bug, but a workaround for a possible issue described above.
