@@ -42,11 +42,10 @@ There are a few integrations with other plugins available to improve your experi
 
 Plugin | Description
 -- | --
-[MythicMobs](https://www.spigotmc.org/resources/5702/) | Drop items from **Mythic Mobs** using special [Skill Type](https://github.com/nulli0n/LootConomy-spigot/wiki/Skills).
-[AdvancedMobArena](https://www.spigotmc.org/resources/26838/) | Disable items drop while in mob arena.
-[ExcellentEnchants](https://www.spigotmc.org/resources/61693/) | Hooks into some enchantments to auto-pickup currency items.
-[PlaceholderAPI](https://www.spigotmc.org/resources/6245/) | Provides a few more [Placeholders](https://github.com/nulli0n/LootConomy-spigot/wiki/PlaceholderAPI) to use in other plugins. You don't need to install any expansions, it's already packed in the plugin.
+-- | --
 
 # ❌ Incompatible/Unsupported Plugins
 Plugin | State | Reason
 -- | -- | --
+NeverTooExpensive | 🔴 | Sets players to Creative gamemode in anvils, as result bypasses all enchant limits.
+Shopkeepers | 🔴 | Enchants are erased after server restart or shops reload.
