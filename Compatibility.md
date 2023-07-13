@@ -45,6 +45,8 @@ Plugin | Description
 -- | --
 
 # ❌ Incompatible/Unsupported Plugins
+**Note:** Any other plugin with custom enchantments may be or not compatible with ExcellentEnchants. Combine them at your own risk.
+
 Plugin | State | Reason
 -- | -- | --
 NeverTooExpensive | 🔴 | Sets players to Creative gamemode in anvils, as result bypasses all enchant limits.
