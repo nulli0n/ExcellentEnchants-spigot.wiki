@@ -16,6 +16,7 @@ Regrowth | Restores certain amount hearts over the time regardless of the food a
 Saturation | Restores certain amount of food and saturation over the time. | Helmet | -
 Self-Destruction | Creates an explosion on death. | Chestplate | -
 Sonic | Grants Speed effect. | Boots | -
+Stopping Force | Reduces knockback when getting damage. | Leggings | -
 
 # Bow Enchantments
 Name | Description | Applies To | Conflicts With
@@ -23,6 +24,7 @@ Name | Description | Applies To | Conflicts With
 Bomber | Chance to launch TNT instead of an Arrow. | Bows, Crossbows | Power, Punch, Flame, Ender Bow, Ghast, Explosive Arrows,  Poisoned Arrows, Withered Arrows, Confusing Arrows, Dragonfire Arrows,  Electrified Arrows
 Hover | Chance to launch an arrow with Levitation effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
 Ender Bow | Chance to launch an Ender Pearl instead of an Arrow. | Bows, Crossbows | Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows, Confusing Arrows
+Flare | Chance to create a torch where arrow land. | Bows, Crossbows | -
 Ghast | Chance to launch a Fireball instead of an Arrow. | Bows, Crossbows | Ender Bow, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows, Confusing Arrows
 Confusing Arrows | Chance to launch an arrow with Nausea effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows
 Dragonfire Arrows | Chance to launch an arrow with Dragon Breath effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Confusing Arrows, Electrified Arrows
@@ -88,5 +90,6 @@ Wither | Chance to apply Wither effect on hit. | Swords, Axes | -
 Name | Description | Applies To | Conflicts With
 -- | -- | -- | --
 Curse of Breaking | Chance to take extra item durability points. | All Items | Unbreaking
+Curse of Mediocrity | Chance to disenchant dropped items from blocks and mobs / players. | Tools, Weapons | -
 Curse of Misfortune | Chance to have no drop/loot from mobs/blocks. | Tools, Weapons | Fortune, Looting
 Curse of Fragility | Prevents item from being grindstoned or anviled. | All Items | -
