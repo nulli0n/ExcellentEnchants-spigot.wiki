@@ -6,6 +6,7 @@ Name | Description | Applies To | Conflicts With
 Aquaman | Grants Water Breathing effect. | Helmet | -
 Bunny Hop | Grants Jump Boost effect. | Boots | -
 Cold Steel | Applies Mining Fatigue effect to the attacker. | Chestplate | -
+Darkness Cloak | Applies Darkness effect to the attacker. | Chestplate | -
 Elemental Protection | Reduces Poison, Magic, Wither, Lightning, Freeze damage. | All Armor | -
 Flame Walker | Similar to the vanilla Frost Walker enchantment,  creates magma blocks when walking over lava, and causes the wearer to be  immune to damage from magma blocks when stepped on. | Boots | Frost Walker
 Fire Shield | Like Thorns, but ignites the attacker. | Chestplate  | -
@@ -21,17 +22,19 @@ Stopping Force | Reduces knockback when getting damage. | Leggings | -
 # Bow Enchantments
 Name | Description | Applies To | Conflicts With
 -- | -- | -- | --
-Bomber | Chance to launch TNT instead of an Arrow. | Bows, Crossbows | Power, Punch, Flame, Ender Bow, Ghast, Explosive Arrows,  Poisoned Arrows, Withered Arrows, Confusing Arrows, Dragonfire Arrows,  Electrified Arrows
-Hover | Chance to launch an arrow with Levitation effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
-Ender Bow | Chance to launch an Ender Pearl instead of an Arrow. | Bows, Crossbows | Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows, Confusing Arrows
+Bomber | Chance to launch TNT instead of an Arrow. | Bows, Crossbows | Power, Punch, Flame, Flare, Ender Bow, Ghast, (Arrow Effect Enchants)
+Ender Bow | Chance to launch an Ender Pearl instead of an Arrow. | Bows, Crossbows | Ghast, Bomber, Flare
+Ghast | Chance to launch a Fireball instead of an Arrow. | Bows, Crossbows | Ender Bow, Bomber, Flare
 Flare | Chance to create a torch where arrow land. | Bows, Crossbows | -
-Ghast | Chance to launch a Fireball instead of an Arrow. | Bows, Crossbows | Ender Bow, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows, Confusing Arrows
-Confusing Arrows | Chance to launch an arrow with Nausea effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows
-Dragonfire Arrows | Chance to launch an arrow with Dragon Breath effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Confusing Arrows, Electrified Arrows
-Electrified Arrows | Chance to launch an arrow with Lightning effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Confusing Arrows
-Explosive Arrows | Chance to launch an arrow with Explosion effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Confusing Arrows, Poisoned Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows
-Poisoned Arrows | Chance to launch an arrow with Poison effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Explosive Arrows, Confusing Arrows, Withered Arrows, Dragonfire Arrows, Electrified Arrows
-Withered Arrows | Chance to launch an arrow with Wither effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber, Explosive Arrows, Poisoned Arrows, Confusing Arrows, Dragonfire Arrows, Electrified Arrows
+Sniper | Increases projectile speed. | Bows, Crossbows | -
+Hover | Chance to launch an arrow with Levitation effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Confusing Arrows | Chance to launch an arrow with Nausea effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Dragonfire Arrows | Chance to launch an arrow with Dragon Breath effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Darkness Arrows | Chance to launch an arrow with Darkness effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Electrified Arrows | Chance to launch an arrow with Lightning effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Explosive Arrows | Chance to launch an arrow with Explosion effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Poisoned Arrows | Chance to launch an arrow with Poison effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Withered Arrows | Chance to launch an arrow with Wither effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
 
 # Tool Enchantments
 Name | Description | Applies To | Conflicts With
