@@ -92,6 +92,7 @@ Wither | Chance to apply Wither effect on hit. | Swords, Axes | -
 # Universal Enchantments
 Name | Description | Applies To | Conflicts With
 -- | -- | -- | --
+Soulbound | Prevents item from being dropped upon death. | All Items | Curse of Vanishing
 Curse of Breaking | Chance to take extra item durability points. | All Items | Unbreaking
 Curse of Mediocrity | Chance to disenchant dropped items from blocks and mobs / players. | Tools, Weapons | -
 Curse of Misfortune | Chance to have no drop/loot from mobs/blocks. | Tools, Weapons | Fortune, Looting
