@@ -18,7 +18,6 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 * `%enchantment_obtain_chance_loot_generation%` - Chance to generate enchantment in Loot Chests.
 * `%enchantment_obtain_chance_fishing%` - Chance to generate enchantment on Fishing items.
 * `%enchantment_obtain_chance_mob_spawning%` - Chance to generate enchantment on Mob Equipment.
-* `%enchantment_cost_item%` - Name of the item enchantment requires to trigger the effect.
 * `%enchantment_charges_max_amount%` - Enchantment max. charges amount.
 * `%enchantment_charges_consume_amount%` - Amount of charges to be consumed per use.
 * `%enchantment_charges_recharge_amount%` - Amount of charges to be restored per fuel item.
