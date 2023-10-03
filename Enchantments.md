@@ -34,6 +34,7 @@ Darkness Arrows | Chance to launch an arrow with Darkness effect on hit. | Bows,
 Electrified Arrows | Chance to launch an arrow with Lightning effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
 Explosive Arrows | Chance to launch an arrow with Explosion effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
 Poisoned Arrows | Chance to launch an arrow with Poison effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
+Vampiric Arrows | Chance to restore health on arrow hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
 Withered Arrows | Chance to launch an arrow with Wither effect on hit. | Bows, Crossbows | Ender Bow, Ghast, Bomber
 
 # Tool Enchantments
@@ -68,6 +69,7 @@ Bane of Netherspawn | Chance to inflict additional damage to nether mobs. | Swor
 Blindness | Chance to apply Blindness effect on hit. | Swords, Axes | -
 Confusion | Chance to apply Nausea effect on hit. | Swords, Axes | -
 Cure | Chance to cure Zombified Piglins and Zombie Villagers on hit. | Swords, Axes | -
+Curse of Death | If you kill a player, you have a chance of dying too. | Swords, Axes | -
 Cutter | Chance to reduce durability and unequip enemy's armor on hit. | Swords, Axes | -
 Decapitator | Chance to drop enemy's head on kill. | Swords, Axes | -
 Double Strike | Chance to inflict double damage. | Swords, Axes | -
@@ -81,6 +83,7 @@ Rage | Chance to receive Strength effect on hit. | Swords, Axes | -
 Rocket | Chance to launch an enemy into the space on hit. | Swords, Axes | -
 Scavenger | Chance to receive additional loot from mobs on kill. | Swords, Axes | -
 Surprise | Chance to apply Random effect on hit. | Swords, Axes | -
+Swiper | Chance to steal player's XP on hit. | Swords, Axes | -
 Temper | Chance to inflict more damage depends on how many hearts you lost. | Swords, Axes | -
 Thrifty | Chance to receive mob Spawn Egg on kill. | Swords, Axes | -
 Thunder | Chance to summon Lightning strike on hit. | Swords, Axes | -
@@ -92,6 +95,7 @@ Wither | Chance to apply Wither effect on hit. | Swords, Axes | -
 # Universal Enchantments
 Name | Description | Applies To | Conflicts With
 -- | -- | -- | --
+Restore | When an item breaks it loses the enchant and the item is brought back to certain durability. | All Items | -
 Soulbound | Prevents item from being dropped upon death. | All Items | Curse of Vanishing
 Curse of Breaking | Chance to take extra item durability points. | All Items | Unbreaking
 Curse of Mediocrity | Chance to disenchant dropped items from blocks and mobs / players. | Tools, Weapons | -
